@@ -47,7 +47,7 @@ export default function Login() {
             }}>
                 <Activity size={32} color="white" />
             </div>
-            <Title level={2} style={{ margin: 0, fontWeight: 800 }}>Medilogic<span style={{ color: 'var(--primary-color)' }}>Fontend</span> React</Title>
+            <Title level={2} style={{ margin: 0, fontWeight: 800 }}>MediLogic<span style={{ color: 'var(--primary-color)' }}>Pro</span></Title>
             <Text type="secondary">Enterprise Pharmacy Management System</Text>
           </div>
 

@@ -115,7 +115,7 @@ const Sidebar = () => {
             <Pill size={24} color="white" />
         </div>
         <h2 style={{ color: 'var(--text-main)', margin: 0, fontWeight: 800, fontSize: '18px', letterSpacing: '-0.03em' }}>
-            Medilogic<span style={{ color: 'var(--primary-color)' }}>Fontend</span> React
+            MediLogic<span style={{ color: 'var(--primary-color)' }}>Pro</span>
         </h2>
       </div>
       <Menu 
